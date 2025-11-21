@@ -2,7 +2,9 @@ package br.com.projeto.prontuario.model;
 
 public class TabelaEntidade {
 
-    String id, nomeMedico, data;
+    private String id;
+    private String nomeMedico;
+    private String data;
 
     public TabelaEntidade(String id, String nomeMedico, String data) {
         this.id = id;
