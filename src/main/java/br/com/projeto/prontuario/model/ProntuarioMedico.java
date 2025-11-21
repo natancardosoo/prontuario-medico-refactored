@@ -1,13 +1,14 @@
 package br.com.projeto.prontuario.model;
 
 public class ProntuarioMedico {
-    String anamnese;
-    String plano_terapeutico;
-    String encaminhamento;
-    String id_Funcionario;
-    String id_Atendimento;
+    private String anamnese;
+    private String plano_terapeutico;
+    private String encaminhamento;
+    private String id_Funcionario;
+    private String id_Atendimento;
 
-    public ProntuarioMedico(String anamnese, String plano_terapeutico, String encaminhamento, String id_Funcionario, String id_Atendimento) {
+    public ProntuarioMedico(String anamnese, String plano_terapeutico, String encaminhamento, String id_Funcionario,
+            String id_Atendimento) {
         this.anamnese = anamnese;
         this.plano_terapeutico = plano_terapeutico;
         this.encaminhamento = encaminhamento;
